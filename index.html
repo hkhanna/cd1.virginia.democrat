@@ -17,9 +17,10 @@ body {
   line-height: 1.6;
   color: #3f3f46;
   background: #fff;
+  border-top: 6px solid #1d4ed8;
 }
 .wrap { max-width: 640px; margin: 0 auto; padding: 0 24px; }
-.hero { padding: 96px 0 72px; }
+.hero { padding: 96px 0 40px; }
 h1, h2 {
   font-family: "Literata", Georgia, serif;
   font-weight: 400;
@@ -37,8 +38,39 @@ h1 { font-size: 44px; line-height: 1.1; }
 h2 { font-size: 24px; line-height: 1.25; }
 .panel p { margin: 10px 0 0; }
 .panel { margin-bottom: 96px; }
+.upcoming {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(24, 24, 27, 0.06);
+}
+.card time {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #71717a;
+}
+.card h3 {
+  margin: 6px 0 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #18181b;
+}
 @media (max-width: 520px) {
-  .hero { padding: 56px 0 48px; }
+  .hero { padding: 56px 0 32px; }
   h1 { font-size: 34px; }
   .panel { padding: 24px; }
 }
@@ -48,12 +80,34 @@ h2 { font-size: 24px; line-height: 1.25; }
 <div class="wrap">
   <section class="hero">
     <h1>First Congressional District Democratic Committee</h1>
-    <p class="lede">Part of the Democratic Party of Virginia.</p>
+    <p class="lede">The Democratic Party of Virginia</p>
   </section>
 
   <section class="panel">
     <h2>2027 Reorganization Convention</h2>
     <p>Details on the upcoming convention are coming soon.</p>
+    <ul class="upcoming">
+      <li class="card">
+        <time datetime="2026-12-13">Available December 13, 2026</time>
+        <h3>Approved Call to Convention</h3>
+      </li>
+      <li class="card">
+        <time datetime="2026-12-13">Available December 13, 2026</time>
+        <h3>Sample Calls to Caucus</h3>
+      </li>
+      <li class="card">
+        <time datetime="2027-01-01">Available January 1, 2027</time>
+        <h3>Central Committee Candidate Filing Form</h3>
+      </li>
+      <li class="card">
+        <time datetime="2027-01-01">Available January 1, 2027</time>
+        <h3>Candidate Statement Form</h3>
+      </li>
+      <li class="card">
+        <time datetime="2027-01-15">Available January 15, 2027</time>
+        <h3>Slate Filing Form</h3>
+      </li>
+    </ul>
   </section>
 
 </div>
