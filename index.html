@@ -134,6 +134,38 @@ h2 { font-size: 24px; line-height: 1.2; color: var(--navy); }
 .welcome h2 + p { margin-top: 42px; }
 .welcome .signature { margin-top: 20px; font-weight: 700; color: var(--navy); }
 .welcome .signature span { font-weight: 400; color: var(--muted); }
+.samples { margin-top: 56px; }
+.samples .note { margin: 8px 0 0; color: var(--muted); max-width: 640px; }
+.caucus-types {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 680px) { .caucus-types { grid-template-columns: 1fr 1fr; } }
+.caucus-types li {
+  border-top: 4px solid var(--blue);
+  background: #fff;
+  padding: 18px 22px 20px;
+  box-shadow: 0 1px 0 #d8d4c9;
+}
+.caucus-types .kind { margin: 0; font-size: 20px; font-weight: 800; color: var(--navy); }
+.caucus-types .desc { margin: 4px 0 0; font-size: 15px; color: var(--muted); }
+.caucus-types .call {
+  display: inline-block;
+  margin-top: 14px;
+  font-weight: 800;
+  color: var(--blue);
+}
+.caucus-types .rules {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.caucus-types .rules a { color: inherit; }
+.caucus-types a:hover { color: var(--navy); }
 .later { margin-top: 56px; }
 .upcoming {
   list-style: none;
@@ -210,9 +242,27 @@ h2 { font-size: 24px; line-height: 1.2; color: var(--navy); }
   </section>
   </div>
 
+  <section class="samples">
+    <h2>Sample Calls to Caucus</h2>
+    <p class="note">For county and city committees choosing delegates to the convention. Each sample is a Word document: fill in the brackets and delete the instructions box before publishing.</p>
+    <ul class="caucus-types">
+      <li>
+        <h3 class="kind">Assembled caucus</h3>
+        <p class="desc">Participants meet in person at a set time.</p>
+        <a class="call" href="assets/Sample%20Call%20to%20Assembled%20Caucus%20%28CD-1%202027%29.docx">Sample Call to Caucus (Word)</a>
+        <span class="rules">Also: <a href="assets/Sample%20Rules%20for%20an%20Assembled%20Caucus.docx">sample rules for an assembled caucus</a></span>
+      </li>
+      <li>
+        <h3 class="kind">Unassembled caucus</h3>
+        <p class="desc">Voters drop in during set hours, sign the pledge, and vote.</p>
+        <a class="call" href="assets/Sample%20Call%20to%20Unassembled%20Caucus%20%28CD-1%202027%29.docx">Sample Call to Caucus (Word)</a>
+        <span class="rules">Also: <a href="assets/Sample%20Rules%20for%20an%20Unassembled%20Caucus.docx">sample rules for an unassembled caucus</a></span>
+      </li>
+    </ul>
+  </section>
+
   <h2 class="later">Coming soon</h2>
   <ul class="upcoming">
-    <li><span class="item">Sample Calls to Caucus</span> <time datetime="2026-12-13">December 13, 2026</time></li>
     <li><span class="item">Candidate Statement Form</span> <time datetime="2027-01-01">January 1, 2027</time></li>
   </ul>
 
